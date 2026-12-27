@@ -1,0 +1,10 @@
+{
+  "id": "tasks-companion",
+  "name": "Tasks Companion",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Add weekly/monthly plans, time estimates, built-in time logging, note-level task summaries, and a task calendar to Markdown tasks.",
+  "author": "randomsophia",
+  "authorUrl": "https://github.com/randomsophia",
+  "isDesktopOnly": false
+}

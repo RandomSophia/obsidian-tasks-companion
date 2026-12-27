@@ -1,0 +1,15 @@
+{
+  "name": "tasks-companion",
+  "version": "1.0.0",
+  "description": "Add weekly/monthly plans, time estimates, built-in time logging, note-level task summaries, and a task calendar to Markdown tasks.",
+  "author": "randomsophia",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node tests/run.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
